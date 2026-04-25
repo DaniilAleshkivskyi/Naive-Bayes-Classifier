@@ -1,4 +1,4 @@
-package models;
+package helpers;
 
 import java.io.BufferedReader;
 import java.io.File;
@@ -18,10 +18,10 @@ public class Reader {
             StringBuilder sb = new StringBuilder();
             while (reader.ready()){
                 sb.append(reader.readLine());
-                sb.append(System.lineSeparator());
+                sb.append("\n");
             }
             content = sb.toString();
-            System.out.println(content);
+            //System.out.println(content);
         }catch (Exception e){
             e.printStackTrace();
             System.exit(0);

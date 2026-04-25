@@ -1,12 +1,12 @@
-package Helpers;
+package helpers;
 
-import Models.ConfusionMatrix;
-import Models.MetricsModel;
+import models.ConfusionMatrix;
+import models.MetricsModel;
 
 import java.util.List;
 
 public class EvaluationMetrics {
-    public static MetricsModel measureAccuracy(List<Integer> realClasses,List<Integer> predictedClasses) {
+    public static MetricsModel measureAccuracy(List<Integer> realClasses, List<Integer> predictedClasses) {
         int correct = 0;
         var i = realClasses.iterator();
         var j = predictedClasses.iterator();
